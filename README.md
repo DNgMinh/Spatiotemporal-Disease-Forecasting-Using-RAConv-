@@ -1,5 +1,7 @@
 # RAConv-Based SEIR Metapopulation Simulation
 
+You can read the detail report [here](/RAConvEpidemiologyReport.pdf).   
+
 Spatiotemporal epidemic forecasting across 256 Texas cities using a deep learning architecture adapted from cellular traffic prediction. Built for **COMP 4360 -- Machine Learning** at the University of Manitoba.
 
 ![Geographic wave spread](plot/geographic_wave_spread.gif)
